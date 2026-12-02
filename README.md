@@ -44,12 +44,12 @@ Full-Stack Developer experienced in architecting production-ready apps, Express.
 - It supports sqlite, mariadb and mysql.
 
 
-**ShelfHost** (Self hostable google play book) => [ShelfHost](https://shelfhost.dipankarshaw.qzz.io)
+**ShelfHost** (Self hostable google play book) => [ShelfHost](https://shelfhost.dshaw.dev/)
 
 - Stack: Nuxt, Tailwind CSS, Cloudflare worker, D1, R2
 - Built an open-source pdf library that can be hosted on a free tier cloudflare account
 
-**AI Mock Test App** (AI powered mock test site for MAKAUT students like me) => [Makaut Mock Test](https://makautmocktest.netlify.app/)
+**AI Mock Test App** (AI powered mock test site for MAKAUT students like me) => [Makaut Mock Test](https://mocktest.dshaw.dev/)
 
 - Stack: React, TailwindCSS, Python, FastAPI, Netlify, Render
 
